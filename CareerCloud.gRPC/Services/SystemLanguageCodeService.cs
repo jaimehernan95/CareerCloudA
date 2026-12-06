@@ -24,7 +24,7 @@ namespace CareerCloud.gRPC.Services
         public override Task<SystemLanguageCodePayLoad> ReadSystemLanguageCode(IdRequestLanguageCode request, ServerCallContext context)
         {
             SystemLanguageCodePoco poco = _logic.Get(request.LanguageID);
-            return new Task<SystemLanguageCodePayLoad>(() => new SystemLanguageCodePayLoad()
+            return Task.FromResult(new SystemLanguageCodePayLoad()
             {
                 LanguageID = poco.LanguageID.ToString(),
                 Name = poco.Name,
@@ -42,7 +42,7 @@ namespace CareerCloud.gRPC.Services
             }
             };
             _logic.Add(pocos);
-            return new Task<Empty>(() => new Empty());
+            return Task.FromResult(new Empty());
         }
 
         public override Task<Empty> UpdateSystemLanguageCode(SystemLanguageCodePayLoad request, ServerCallContext context)
@@ -55,7 +55,7 @@ namespace CareerCloud.gRPC.Services
             }
             };
             _logic.Update(pocos);
-            return new Task<Empty>(() => new Empty());
+            return Task.FromResult(new Empty());
         }
         public override Task<Empty> DeleteSystemLanguageCode(SystemLanguageCodePayLoad request, ServerCallContext context)
         {
@@ -67,7 +67,7 @@ namespace CareerCloud.gRPC.Services
             }
             };
             _logic.Delete(pocos);
-            return new Task<Empty>(() => new Empty());
+            return Task.FromResult(new Empty());
         }
     }
 }

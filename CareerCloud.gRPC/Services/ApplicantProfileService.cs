@@ -23,7 +23,7 @@ namespace CareerCloud.gRPC.Services
         public override Task<ApplicantProfilePayLoad> ReadApplicantProfile(IdRequestProfile request, ServerCallContext context)
         {
             ApplicantProfilePoco poco = _logic.Get(Guid.Parse(request.Id));
-            return new Task<ApplicantProfilePayLoad>(() => new ApplicantProfilePayLoad()
+            return Task.FromResult(new ApplicantProfilePayLoad()
             {
 
                 Id = poco.Id.ToString(),
@@ -57,7 +57,7 @@ namespace CareerCloud.gRPC.Services
              };
             _logic.Delete(pocos);
 
-            return new Task<Empty>(() => new Empty());
+            return Task.FromResult(new Empty());
         }
 
         public override Task<Empty> UpdateApplicantProfile(ApplicantProfilePayLoad request, ServerCallContext context)
@@ -78,7 +78,7 @@ namespace CareerCloud.gRPC.Services
              };
             _logic.Update(pocos);
 
-            return new Task<Empty>(() => new Empty());
+            return Task.FromResult(new Empty());
         }
         public override Task<Empty> DeleteApplicantProfile(ApplicantProfilePayLoad request, ServerCallContext context)
         {
@@ -98,7 +98,7 @@ namespace CareerCloud.gRPC.Services
              };
             _logic.Delete(pocos);
 
-            return new Task<Empty>(() => new Empty());
+            return Task.FromResult(new Empty());
         }
 
     }

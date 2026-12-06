@@ -25,7 +25,7 @@ namespace CareerCloud.gRPC.Services
         public override Task<CompanyDescriptionPayLoad> ReadCompanyDescription(IdRequestDescription request, ServerCallContext context)
         {
             CompanyDescriptionPoco poco = _logic.Get(Guid.Parse(request.Id));
-            return new Task<CompanyDescriptionPayLoad>(() => new CompanyDescriptionPayLoad()
+            return Task.FromResult(new CompanyDescriptionPayLoad()
             {
 
                 Id = poco.Id.ToString(),
@@ -48,7 +48,7 @@ namespace CareerCloud.gRPC.Services
              };
             _logic.Add(pocos);
 
-            return new Task<Empty>(() => new Empty());
+            return Task.FromResult(new Empty());
         }
 
         public override Task<Empty> UpdateCompanyDescription(CompanyDescriptionPayLoad request, ServerCallContext context)
@@ -63,7 +63,7 @@ namespace CareerCloud.gRPC.Services
              };
             _logic.Update(pocos);
 
-            return new Task<Empty>(() => new Empty());
+            return Task.FromResult(new Empty());
         }
         public override Task<Empty> DeleteCompanyDescription(CompanyDescriptionPayLoad request, ServerCallContext context)
         {
@@ -77,7 +77,7 @@ namespace CareerCloud.gRPC.Services
              };
             _logic.Delete(pocos);
 
-            return new Task<Empty>(() => new Empty());
+            return Task.FromResult(new Empty());
         }
     }
 }

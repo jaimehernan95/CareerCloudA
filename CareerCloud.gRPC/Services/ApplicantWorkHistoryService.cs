@@ -25,7 +25,7 @@ namespace CareerCloud.gRPC.Services
         public override Task<ApplicantWorkHistoryPayLoad> ReadApplicantWorkHistory(IdRequestWorkHistory request, ServerCallContext context)
         {
             ApplicantWorkHistoryPoco poco = _logic.Get(Guid.Parse(request.Id));
-            return new Task<ApplicantWorkHistoryPayLoad>(() => new ApplicantWorkHistoryPayLoad()
+            return Task.FromResult(new ApplicantWorkHistoryPayLoad()
             {
 
                 Id = poco.Id.ToString(),
@@ -61,7 +61,7 @@ namespace CareerCloud.gRPC.Services
              };
             _logic.Add(pocos);
 
-            return new Task<Empty>(() => new Empty());
+            return Task.FromResult(new Empty());
         }
 
         public override Task<Empty> UpdateApplicantWorkHistory(ApplicantWorkHistoryPayLoad request, ServerCallContext context)
@@ -82,7 +82,7 @@ namespace CareerCloud.gRPC.Services
              };
             _logic.Update(pocos);
 
-            return new Task<Empty>(() => new Empty());
+            return Task.FromResult(new Empty());
         }
         public override Task<Empty> DeleteApplicantWorkHistory(ApplicantWorkHistoryPayLoad request, ServerCallContext context)
         {
@@ -102,7 +102,7 @@ namespace CareerCloud.gRPC.Services
              };
             _logic.Delete(pocos);
 
-            return new Task<Empty>(() => new Empty());
+            return Task.FromResult(new Empty());
         }
 
     }

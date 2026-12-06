@@ -6,7 +6,6 @@ using System.Collections.Generic;
 using System.Text.RegularExpressions;
 using CareerCloud.Pocos;
 using CareerCloud.DataAccessLayer;
-using CareerCloud.ADODataAccessLayer;
 using CareerCloud.BusinessLogicLayer;
 
 public class SecurityLoginLogic : BaseLogic<SecurityLoginPoco>
@@ -126,7 +125,7 @@ public class SecurityLoginLogic : BaseLogic<SecurityLoginPoco>
     private static byte[] GetSalt(int maximumSaltLength)
     {
         var salt = new byte[maximumSaltLength];
-        using (var random = new RNGCryptoServiceProvider())
+        using (var random = RandomNumberGenerator.Create())
         {
             random.GetNonZeroBytes(salt);
         }
@@ -150,7 +149,7 @@ public class SecurityLoginLogic : BaseLogic<SecurityLoginPoco>
             plainTextWithSaltBytes[plainTextBytes.Length + i] = saltBytes[i];
         }
 
-        HashAlgorithm hash = new SHA512Managed();
+        using HashAlgorithm hash = SHA512.Create();
         byte[] hashBytes = hash.ComputeHash(plainTextWithSaltBytes);
         byte[] hashWithSaltBytes = new byte[hashBytes.Length + saltBytes.Length];
         for (int i = 0; i < hashBytes.Length; i++)

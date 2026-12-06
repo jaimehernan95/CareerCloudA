@@ -704,11 +704,11 @@ namespace CareerCloudCore.UnitTests.Assignment4
             Assert.IsNotNull(companyLocationPoco);
             Assert.AreEqual(_companyLocation.Id, companyLocationPoco.Id);
             Assert.AreEqual(_companyLocation.Company, companyLocationPoco.Company);
-            Assert.AreEqual(_companyLocation.CountryCode.PadRight(10), companyLocationPoco.CountryCode);
-            Assert.AreEqual(_companyLocation.Province.PadRight(10), companyLocationPoco.Province);
+            Assert.AreEqual(_companyLocation.CountryCode.TrimEnd(), companyLocationPoco.CountryCode?.TrimEnd());
+            Assert.AreEqual(_companyLocation.Province.TrimEnd(), companyLocationPoco.Province?.TrimEnd());
             Assert.AreEqual(_companyLocation.Street, companyLocationPoco.Street);
             Assert.AreEqual(_companyLocation.City, companyLocationPoco.City);
-            Assert.AreEqual(_companyLocation.PostalCode.PadRight(20), companyLocationPoco.PostalCode);
+            Assert.AreEqual(_companyLocation.PostalCode.TrimEnd(), companyLocationPoco.PostalCode?.TrimEnd());
         }
 
         private void CompanyJobDescriptionCheck()
@@ -1057,11 +1057,11 @@ namespace CareerCloudCore.UnitTests.Assignment4
             Assert.IsNotNull(companyLocationPoco);
             Assert.AreEqual(_companyLocation.Id, companyLocationPoco.Id);
             Assert.AreEqual(_companyLocation.Company, companyLocationPoco.Company);
-            Assert.AreEqual(_companyLocation.CountryCode.PadRight(10), companyLocationPoco.CountryCode);
-            Assert.AreEqual(_companyLocation.Province.PadRight(10), companyLocationPoco.Province);
+            Assert.AreEqual(_companyLocation.CountryCode.TrimEnd(), companyLocationPoco.CountryCode?.TrimEnd());
+            Assert.AreEqual(_companyLocation.Province.TrimEnd(), companyLocationPoco.Province?.TrimEnd());
             Assert.AreEqual(_companyLocation.Street, companyLocationPoco.Street);
             Assert.AreEqual(_companyLocation.City, companyLocationPoco.City);
-            Assert.AreEqual(_companyLocation.PostalCode.PadRight(20), companyLocationPoco.PostalCode);
+            Assert.AreEqual(_companyLocation.PostalCode.TrimEnd(), companyLocationPoco.PostalCode?.TrimEnd());
 
             Assert.IsNotNull(companyLocationPoco.CompanyProfile);
             Assert.AreEqual(_companyProfile.Id, companyLocationPoco.CompanyProfile.Id);

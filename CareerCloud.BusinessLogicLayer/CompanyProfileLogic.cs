@@ -21,7 +21,9 @@ namespace CareerCloud.BusinessLogicLayer
                 {
                     exceptions.Add(new ValidationException(600, "Valid websites must end with the following extensions"));
                 }
-                else if (somestring.Substring(somestring.Length - 4, 4) != ".com" || somestring.Substring(somestring.Length - 4, 4) != ".biz" || somestring.Substring(somestring.Length - 2, 3) != ".ca")
+                else if (!somestring.EndsWith(".com", StringComparison.OrdinalIgnoreCase) &&
+                         !somestring.EndsWith(".biz", StringComparison.OrdinalIgnoreCase) &&
+                         !somestring.EndsWith(".ca", StringComparison.OrdinalIgnoreCase))
                 {
                     exceptions.Add(new ValidationException(600, "Valid websites must end with the following extensions"));
                 }

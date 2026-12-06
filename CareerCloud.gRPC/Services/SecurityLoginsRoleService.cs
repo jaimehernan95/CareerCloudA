@@ -25,7 +25,7 @@ namespace CareerCloud.gRPC.Services
         public override Task<SecurityLoginsRolePayLoad> ReadSecurityLoginsRole(IdRequestLoginsRole request, ServerCallContext context)
         {
             SecurityLoginsRolePoco poco = _logic.Get(Guid.Parse(request.Id));
-            return new Task<SecurityLoginsRolePayLoad>(() => new SecurityLoginsRolePayLoad()
+            return Task.FromResult(new SecurityLoginsRolePayLoad()
             {
                 Id = poco.Id.ToString(),
                 Login = poco.Login.ToString(),
@@ -41,7 +41,7 @@ namespace CareerCloud.gRPC.Services
             }
             };
             _logic.Add(pocos);
-            return new Task<Empty>(() => new Empty());
+            return Task.FromResult(new Empty());
         }
 
         public override Task<Empty> UpdateSecurityLoginsRole(SecurityLoginsRolePayLoad request, ServerCallContext context)
@@ -53,7 +53,7 @@ namespace CareerCloud.gRPC.Services
             }
             };
             _logic.Update(pocos);
-            return new Task<Empty>(() => new Empty());
+            return Task.FromResult(new Empty());
         }
         public override Task<Empty> DeleteSecurityLoginsRole(SecurityLoginsRolePayLoad request, ServerCallContext context)
         {
@@ -64,7 +64,7 @@ namespace CareerCloud.gRPC.Services
             }
             };
             _logic.Delete(pocos);
-            return new Task<Empty>(() => new Empty());
+            return Task.FromResult(new Empty());
         }
 
     }

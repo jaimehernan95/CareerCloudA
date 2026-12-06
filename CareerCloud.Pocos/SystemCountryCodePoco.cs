@@ -15,5 +15,6 @@ namespace CareerCloud.Pocos
         [Key] public string Code { get; set; }
         public virtual ICollection<ApplicantProfilePoco> ApplicantProfiles { get; set; }
         public virtual ICollection<ApplicantWorkHistoryPoco> ApplicantWorkHistories { get; set; }
+        public virtual ICollection<CompanyLocationPoco> CompanyLocations { get; set; }
     }
 }

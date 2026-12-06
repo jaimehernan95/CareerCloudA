@@ -27,5 +27,6 @@ namespace CareerCloud.Pocos
         public Byte[] TimeStamp { get; set; }
         [Key] public Guid Id { get; set; }
         public virtual CompanyProfilePoco CompanyProfile { get; set; }
+        public virtual SystemCountryCodePoco SystemCountryCode { get; set; }
     }
 }

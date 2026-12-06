@@ -1,91 +1,70 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 16
-VisualStudioVersion = 16.0.31410.357
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CareerCloud.Pocos", "CareerCloud.Pocos\CareerCloud.Pocos.csproj", "{98A15E93-E934-4CF4-A61E-45502393D1FA}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CareerCloud.Pocos", "CareerCloud.Pocos\CareerCloud.Pocos.csproj", "{21E13CB7-88EA-4C21-AF5C-A3FE7A9EFD83}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CareerCloudCore.UnitTests.Assignment1", "CareerCloudCore.UnitTests.Assignment1\CareerCloudCore.UnitTests.Assignment1\CareerCloudCore.UnitTests.Assignment1.csproj", "{416DACC6-7F15-4198-998D-286B0A2663DB}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CareerCloud.DataAccessLayer", "CareerCloud.DataAccessLayer\CareerCloud.DataAccessLayer.csproj", "{1B02904E-BA86-4538-8E8F-AAAF87E640B0}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CareerCloud.DataAccessLayer", "CareerCloud.DataAccessLayer\CareerCloud.DataAccessLayer.csproj", "{372A2127-A2B2-46BE-BCD5-93D5FEC35275}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CareerCloud.ADODataAccessLayer", "CareerCloud.ADODataAccessLayer\CareerCloud.ADODataAccessLayer.csproj", "{3C09B85A-56DE-49B0-8F01-4592A4F99B8D}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CareerCloud.ADODataAccessLayer", "CareerCloud.ADODataAccessLayer\CareerCloud.ADODataAccessLayer.csproj", "{5A8877E4-6016-447A-AA11-9B353AD5F132}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CareerCloud.EntityFrameworkDataAccess", "CareerCloud.EntityFrameworkDataAccess\CareerCloud.EntityFrameworkDataAccess.csproj", "{FB30FF59-CFF3-4A1E-93AE-A6E7E7836CAA}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CareerCloudCore.UnitTests.Assignment2", "CareerCloudCore.UnitTests.Assignment2\CareerCloudCore.UnitTests.Assignment2.csproj", "{D3A0B347-A563-4DFF-95CE-670DF7A0138F}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CareerCloud.BusinessLogicLayer", "CareerCloud.BusinessLogicLayer\CareerCloud.BusinessLogicLayer.csproj", "{E571D130-01E4-4F09-83D0-FA7CF17AB573}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CareerCloud.BusinessLogicLayer", "CareerCloud.BusinessLogicLayer\CareerCloud.BusinessLogicLayer.csproj", "{6D215812-829E-48B0-8CBD-54A2F8184165}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CareerCloud.WebAPI", "CareerCloud.WebAPI\CareerCloud.WebAPI.csproj", "{A3379BEE-1901-4093-AED4-683FBE9FD8F4}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CareerCloudCore.UnitTests.Assignment3", "CareerCloudCore.UnitTests.Assignment3\CareerCloudCore.UnitTests.Assignment3.csproj", "{EF1135F3-B332-4385-97F5-9DE528265992}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CareerCloud.gRPC", "CareerCloud.gRPC\CareerCloud.gRPC.csproj", "{C957FA92-6C8C-45DD-8510-C1E7570584A2}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CareerCloud.EntityFrameworkDataAccess", "CareerCloud.EntityFrameworkDataAccess\CareerCloud.EntityFrameworkDataAccess.csproj", "{A6884E4E-959C-47DE-8D38-AE263771EA7A}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CareerCloudCore.UnitTests.Assignment4", "CareerCloudCore.UnitTests.Assignment4\CareerCloudCore.UnitTests.Assignment4.csproj", "{39741537-8364-4BE0-81CD-090BD2022038}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CareerCloudCore.UnitTests.Assignment4", "CareerCloudCore.UnitTests.Assignment4\CareerCloudCore.UnitTests.Assignment4.csproj", "{01BD1FA2-B037-4C74-9C1C-82A5ABC0425D}"
-EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CareerCloud.WebAPI", "CareerCloud.WebAPI\CareerCloud.WebAPI.csproj", "{8C1E433C-4398-466F-97F4-BEB5F2807621}"
-EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CareerCloudCore.UnitTests.Assignment5", "CareerCloudCore.UnitTests.Assignment5\CareerCloudCore.UnitTests.Assignment5.csproj", "{19BDD977-1C0E-46CF-A76D-3B8828013AE1}"
-EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CareerCloud.gRPC", "CareerCloud.gRPC\CareerCloud.gRPC.csproj", "{0CE31F8F-91D5-474F-8F7B-D010D5321653}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CareerCloudCore.UnitTests.Assignment5", "CareerCloudCore.UnitTests.Assignment5\CareerCloudCore.UnitTests.Assignment5.csproj", "{83BBC890-5B12-44FA-AD37-DBD1A5661B6D}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
-	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{98A15E93-E934-4CF4-A61E-45502393D1FA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{98A15E93-E934-4CF4-A61E-45502393D1FA}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{98A15E93-E934-4CF4-A61E-45502393D1FA}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{98A15E93-E934-4CF4-A61E-45502393D1FA}.Release|Any CPU.Build.0 = Release|Any CPU
-		{416DACC6-7F15-4198-998D-286B0A2663DB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{416DACC6-7F15-4198-998D-286B0A2663DB}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{416DACC6-7F15-4198-998D-286B0A2663DB}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{416DACC6-7F15-4198-998D-286B0A2663DB}.Release|Any CPU.Build.0 = Release|Any CPU
-		{372A2127-A2B2-46BE-BCD5-93D5FEC35275}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{372A2127-A2B2-46BE-BCD5-93D5FEC35275}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{372A2127-A2B2-46BE-BCD5-93D5FEC35275}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{372A2127-A2B2-46BE-BCD5-93D5FEC35275}.Release|Any CPU.Build.0 = Release|Any CPU
-		{5A8877E4-6016-447A-AA11-9B353AD5F132}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{5A8877E4-6016-447A-AA11-9B353AD5F132}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{5A8877E4-6016-447A-AA11-9B353AD5F132}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{5A8877E4-6016-447A-AA11-9B353AD5F132}.Release|Any CPU.Build.0 = Release|Any CPU
-		{D3A0B347-A563-4DFF-95CE-670DF7A0138F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{D3A0B347-A563-4DFF-95CE-670DF7A0138F}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{D3A0B347-A563-4DFF-95CE-670DF7A0138F}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{D3A0B347-A563-4DFF-95CE-670DF7A0138F}.Release|Any CPU.Build.0 = Release|Any CPU
-		{6D215812-829E-48B0-8CBD-54A2F8184165}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{6D215812-829E-48B0-8CBD-54A2F8184165}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{6D215812-829E-48B0-8CBD-54A2F8184165}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{6D215812-829E-48B0-8CBD-54A2F8184165}.Release|Any CPU.Build.0 = Release|Any CPU
-		{EF1135F3-B332-4385-97F5-9DE528265992}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{EF1135F3-B332-4385-97F5-9DE528265992}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{EF1135F3-B332-4385-97F5-9DE528265992}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{EF1135F3-B332-4385-97F5-9DE528265992}.Release|Any CPU.Build.0 = Release|Any CPU
-		{A6884E4E-959C-47DE-8D38-AE263771EA7A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{A6884E4E-959C-47DE-8D38-AE263771EA7A}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{A6884E4E-959C-47DE-8D38-AE263771EA7A}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{A6884E4E-959C-47DE-8D38-AE263771EA7A}.Release|Any CPU.Build.0 = Release|Any CPU
-		{01BD1FA2-B037-4C74-9C1C-82A5ABC0425D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{01BD1FA2-B037-4C74-9C1C-82A5ABC0425D}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{01BD1FA2-B037-4C74-9C1C-82A5ABC0425D}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{01BD1FA2-B037-4C74-9C1C-82A5ABC0425D}.Release|Any CPU.Build.0 = Release|Any CPU
-		{8C1E433C-4398-466F-97F4-BEB5F2807621}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{8C1E433C-4398-466F-97F4-BEB5F2807621}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{8C1E433C-4398-466F-97F4-BEB5F2807621}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{8C1E433C-4398-466F-97F4-BEB5F2807621}.Release|Any CPU.Build.0 = Release|Any CPU
-		{19BDD977-1C0E-46CF-A76D-3B8828013AE1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{19BDD977-1C0E-46CF-A76D-3B8828013AE1}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{19BDD977-1C0E-46CF-A76D-3B8828013AE1}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{19BDD977-1C0E-46CF-A76D-3B8828013AE1}.Release|Any CPU.Build.0 = Release|Any CPU
-		{0CE31F8F-91D5-474F-8F7B-D010D5321653}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{0CE31F8F-91D5-474F-8F7B-D010D5321653}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{0CE31F8F-91D5-474F-8F7B-D010D5321653}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{0CE31F8F-91D5-474F-8F7B-D010D5321653}.Release|Any CPU.Build.0 = Release|Any CPU
-	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
-	GlobalSection(ExtensibilityGlobals) = postSolution
-		SolutionGuid = {0D7213A0-8505-43E0-B924-220FA12328C0}
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{21E13CB7-88EA-4C21-AF5C-A3FE7A9EFD83}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{21E13CB7-88EA-4C21-AF5C-A3FE7A9EFD83}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{21E13CB7-88EA-4C21-AF5C-A3FE7A9EFD83}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{21E13CB7-88EA-4C21-AF5C-A3FE7A9EFD83}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1B02904E-BA86-4538-8E8F-AAAF87E640B0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1B02904E-BA86-4538-8E8F-AAAF87E640B0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1B02904E-BA86-4538-8E8F-AAAF87E640B0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1B02904E-BA86-4538-8E8F-AAAF87E640B0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3C09B85A-56DE-49B0-8F01-4592A4F99B8D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3C09B85A-56DE-49B0-8F01-4592A4F99B8D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3C09B85A-56DE-49B0-8F01-4592A4F99B8D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3C09B85A-56DE-49B0-8F01-4592A4F99B8D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FB30FF59-CFF3-4A1E-93AE-A6E7E7836CAA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FB30FF59-CFF3-4A1E-93AE-A6E7E7836CAA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FB30FF59-CFF3-4A1E-93AE-A6E7E7836CAA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FB30FF59-CFF3-4A1E-93AE-A6E7E7836CAA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E571D130-01E4-4F09-83D0-FA7CF17AB573}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E571D130-01E4-4F09-83D0-FA7CF17AB573}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E571D130-01E4-4F09-83D0-FA7CF17AB573}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E571D130-01E4-4F09-83D0-FA7CF17AB573}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A3379BEE-1901-4093-AED4-683FBE9FD8F4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A3379BEE-1901-4093-AED4-683FBE9FD8F4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A3379BEE-1901-4093-AED4-683FBE9FD8F4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A3379BEE-1901-4093-AED4-683FBE9FD8F4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C957FA92-6C8C-45DD-8510-C1E7570584A2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C957FA92-6C8C-45DD-8510-C1E7570584A2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C957FA92-6C8C-45DD-8510-C1E7570584A2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C957FA92-6C8C-45DD-8510-C1E7570584A2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{39741537-8364-4BE0-81CD-090BD2022038}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{39741537-8364-4BE0-81CD-090BD2022038}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{39741537-8364-4BE0-81CD-090BD2022038}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{39741537-8364-4BE0-81CD-090BD2022038}.Release|Any CPU.Build.0 = Release|Any CPU
+		{83BBC890-5B12-44FA-AD37-DBD1A5661B6D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{83BBC890-5B12-44FA-AD37-DBD1A5661B6D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{83BBC890-5B12-44FA-AD37-DBD1A5661B6D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{83BBC890-5B12-44FA-AD37-DBD1A5661B6D}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal

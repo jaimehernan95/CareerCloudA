@@ -25,7 +25,7 @@ namespace CareerCloud.gRPC.Services
         public override Task<ApplicantSkillPayLoad> ReadApplicantSkill(IdRequestSkill request, ServerCallContext context)
         {
             ApplicantSkillPoco poco = _logic.Get(Guid.Parse(request.Id));
-            return new Task<ApplicantSkillPayLoad>(() => new ApplicantSkillPayLoad()
+            return Task.FromResult(new ApplicantSkillPayLoad()
             {
 
                 Id = poco.Id.ToString(),
@@ -53,7 +53,7 @@ namespace CareerCloud.gRPC.Services
              };
             _logic.Add(pocos);
 
-            return new Task<Empty>(() => new Empty());
+            return Task.FromResult(new Empty());
         }
 
         public override Task<Empty> UpdateApplicantSkill(ApplicantSkillPayLoad request, ServerCallContext context)
@@ -71,7 +71,7 @@ namespace CareerCloud.gRPC.Services
              };
             _logic.Update(pocos);
 
-            return new Task<Empty>(() => new Empty());
+            return Task.FromResult(new Empty());
         }
         public override Task<Empty> DeleteApplicantSkill(ApplicantSkillPayLoad request, ServerCallContext context)
         {
@@ -88,7 +88,7 @@ namespace CareerCloud.gRPC.Services
              };
             _logic.Delete(pocos);
 
-            return new Task<Empty>(() => new Empty());
+            return Task.FromResult(new Empty());
         }
 
     }

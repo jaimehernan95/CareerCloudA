@@ -3,7 +3,6 @@ using System.Collections.Generic;
 using System.Text;
 using CareerCloud.Pocos;
 using CareerCloud.DataAccessLayer;
-using CareerCloud.ADODataAccessLayer;
 using CareerCloud.BusinessLogicLayer;
 namespace CareerCloud.BusinessLogicLayer
 {

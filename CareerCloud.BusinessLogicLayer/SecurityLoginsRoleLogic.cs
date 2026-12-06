@@ -4,9 +4,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-using CareerCloud.Pocos;
 using CareerCloud.DataAccessLayer;
-using CareerCloud.ADODataAccessLayer;
 using CareerCloud.BusinessLogicLayer;
 
 namespace CareerCloud.BusinessLogicLayer

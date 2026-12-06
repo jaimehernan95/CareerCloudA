@@ -30,12 +30,10 @@ namespace CareerCloud.Pocos
         [Column("End_Year")]
         public Int32 EndYear { get; set; }
         [Column("Time_Stamp")]
-        [Timestamp]
+        [NotMapped]
         public Byte[] TimeStamp { get; set; }
         [Key] public Guid Id { get; set; }
 
-        [NotMapped]
-        public byte[] TimeStamp { get; set; }
         public virtual ApplicantProfilePoco ApplicantProfile { get; set; }
         public virtual SystemCountryCodePoco SystemCountryCode { get; set; }
     }

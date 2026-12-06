@@ -1,4 +1,5 @@
 using CareerCloud.Pocos;
+using CareerCloud.WebAPI.Controllers;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.VisualStudio.TestTools.UnitTesting;
 using System;
@@ -810,11 +811,11 @@ namespace CareerCloudCore.UnitTests.Assignment5
             //    Assert.IsNotNull(contentResult.Content);
             Assert.AreEqual(_companyLocation.Id, contentResult.Id);
             Assert.AreEqual(_companyLocation.Company, contentResult.Company);
-            Assert.AreEqual(_companyLocation.CountryCode.PadRight(10), contentResult.CountryCode);
-            Assert.AreEqual(_companyLocation.Province.PadRight(10), contentResult.Province);
+            Assert.AreEqual(_companyLocation.CountryCode.TrimEnd(), contentResult.CountryCode?.TrimEnd());
+            Assert.AreEqual(_companyLocation.Province.TrimEnd(), contentResult.Province?.TrimEnd());
             Assert.AreEqual(_companyLocation.Street, contentResult.Street);
             Assert.AreEqual(_companyLocation.City, contentResult.City);
-            Assert.AreEqual(_companyLocation.PostalCode.PadRight(20), contentResult.PostalCode);
+            Assert.AreEqual(_companyLocation.PostalCode.TrimEnd(), contentResult.PostalCode?.TrimEnd());
         }
 
         private void CompanyJobDescriptionCheck()

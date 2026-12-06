@@ -57,7 +57,7 @@ namespace CareerCloud.WebAPI.Controllers
 
         [HttpPost]
         [Route("JobSkill")]
-        public ActionResult PutCompanyJobSkill([FromBody] CompanyJobSkillPoco[] appEdupocos)
+        public ActionResult PostCompanyJobSkill([FromBody] CompanyJobSkillPoco[] appEdupocos)
         {
             _logic.Add(appEdupocos);
             return Ok();
@@ -66,7 +66,7 @@ namespace CareerCloud.WebAPI.Controllers
 
         [HttpPut]
         [Route("JobSkill")]
-        public ActionResult PostCompanyJobSkill([FromBody] CompanyJobSkillPoco[] appEdupocos)
+        public ActionResult PutCompanyJobSkill([FromBody] CompanyJobSkillPoco[] appEdupocos)
         {
             _logic.Update(appEdupocos);
             return Ok();
